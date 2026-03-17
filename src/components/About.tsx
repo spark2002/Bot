@@ -48,15 +48,9 @@ export const About = () => {
         <div className="relative">
           <div className="aspect-square rounded-3xl overflow-hidden glass p-4">
             <img 
-              src="/profile.png" 
+              src="/profile.jpg" 
               alt="Abhishek Munde" 
               className="w-full h-full object-cover rounded-2xl hover:scale-105 transition-all duration-500"
-              referrerPolicy="no-referrer"
-              onError={(e) => {
-                const target = e.target as HTMLImageElement;
-                // Fallback to a professional placeholder if the user hasn't uploaded their photo yet
-                target.src = "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=800&auto=format&fit=crop";
-              }}
             />
           </div>
           <div className="absolute -bottom-6 -right-6 glass p-6 rounded-2xl shadow-xl">
